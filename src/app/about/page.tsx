@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { LinkedinIcon } from "@/components/ui/LinkedinIcon";
+import michaelPortrait from "../../../public/michael-portrait.png";
 
 export const metadata: Metadata = {
   title: "About Michael Oladejo",
@@ -104,7 +105,7 @@ export default function AboutPage() {
                 }}
               >
                 <Image
-                  src="/michael-portrait.png"
+                  src={michaelPortrait}
                   alt="Michael Oladejo"
                   width={400}
                   height={450}

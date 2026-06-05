@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { LinkedinIcon } from "@/components/ui/LinkedinIcon";
+import michaelPortrait from "../../../public/michael-portrait.png";
 
 export function Hero() {
   return (
@@ -207,7 +208,7 @@ export function Hero() {
               />
 
               <Image
-                src="/michael-portrait.png"
+                src={michaelPortrait}
                 alt="Michael Oladejo — Regulatory Risk and RegTech Advisor"
                 width={420}
                 height={480}
