@@ -23,9 +23,16 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Close mobile menu on route change
+  // Close mobile menu on resize and route change
   useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth >= 768) {
+        setMobileOpen(false);
+      }
+    };
+    window.addEventListener("resize", handleResize);
     setMobileOpen(false);
+    return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   return (
@@ -91,7 +98,6 @@ export function Header() {
             <nav
               aria-label="Main navigation"
               style={{
-                display: "flex",
                 alignItems: "center",
                 gap: "2rem",
               }}

@@ -61,13 +61,7 @@ export function Hero() {
 
       <div className="container" style={{ position: "relative", zIndex: 1 }}>
         <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "1fr",
-            gap: "4rem",
-            alignItems: "center",
-          }}
-          className="lg:grid-cols-2"
+          className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"
         >
           {/* Left: Text */}
           <div>

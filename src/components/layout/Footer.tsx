@@ -46,13 +46,7 @@ export function Footer() {
       <div className="container">
         {/* Top row */}
         <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "1fr",
-            gap: "3rem",
-            marginBottom: "4rem",
-          }}
-          className="md:grid-cols-4"
+          className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16"
         >
           {/* Brand */}
           <div>
